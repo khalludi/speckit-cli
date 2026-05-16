@@ -1,0 +1,16 @@
+[package]
+name = "speckit-cli"
+version = "0.1.0"
+edition = "2021"
+description = "Manage spec-kit specs across projects via a shared git repo"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+dirs = "5"
+
+[profile.release]
+lto = true
+strip = true
